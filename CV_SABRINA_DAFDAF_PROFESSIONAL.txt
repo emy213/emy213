@@ -1,0 +1,185 @@
+═══════════════════════════════════════════════════════════════════════════════
+                           SABRINA IMENE DAFDAF
+                      Mobile & Full-Stack Developer
+═══════════════════════════════════════════════════════════════════════════════
+
+CONTACT INFORMATION
+───────────────────────────────────────────────────────────────────────────────
+📍 Location:     Algiers, Algeria | Open to relocation (Qatar, Dubai, Europe)
+📧 Email:        sabrinaimenedafdaf@gmail.com | imenesab2t@gmail.com
+📱 Phone:        +213 798 98 76 22
+🔗 GitHub:       github.com/emy213
+🔗 LinkedIn:     linkedin.com/in/sabrina-imene-dafdaf-490b94389
+🌐 Portfolio:    sabrina-dafdaf-portfolio.vercel.app
+
+
+EDUCATION
+───────────────────────────────────────────────────────────────────────────────
+Higher Technician Diploma (BTS) in Multi-Platform Development
+INSFP Abdelkader Matouk de Beaulieu (ex-ITEEM)
+Algiers, Algeria | 2022 – 2026
+
+
+PROFESSIONAL EXPERIENCE
+───────────────────────────────────────────────────────────────────────────────
+
+Mobile Developer Intern | Ooredoo Algeria                        2025 – 2026
+  ▪ Developed cross-platform monitoring application for TIBCO ESB 
+    infrastructure using Flutter/Dart
+  ▪ Implemented real-time network KPIs dashboard with live alerts and 
+    detailed metrics visualization
+  ▪ Built comprehensive admin system with role-based access control and 
+    user management
+  ▪ Integrated Supabase backend with PostgreSQL Row-Level Security policies 
+    for secure data handling
+  ▪ Designed multi-language support (EN/FR) with dark/light theme 
+    functionality
+  ▪ Contributed to production telecom mobile application using Android 
+    (Java/Kotlin)
+  ▪ Integrated REST APIs for dynamic data handling and improved application 
+    stability
+  ▪ Collaborated with development team following industry best practices
+
+
+TECHNICAL PROJECTS
+───────────────────────────────────────────────────────────────────────────────
+
+1. Ooredoo ESB Monitoring Application                    Final-Year | 2026
+   Flutter, Dart, Supabase, Firebase, PostgreSQL, fl_chart
+   
+   ▸ Built enterprise-grade cross-platform monitoring solution for Ooredoo's 
+     TIBCO ESB infrastructure
+   ▸ Implemented real-time infrastructure metrics tracking and network KPI 
+     monitoring with detailed views
+   ▸ Developed web service status monitoring with automated live alert system
+   ▸ Created secure authentication system with admin user management and 
+     role-based permissions
+   ▸ Integrated fl_chart for advanced data visualization and analytics 
+     dashboards
+   ▸ Designed responsive UI with theme switching and internationalization 
+     (EN/FR)
+   ▸ Utilized Supabase for backend services with Firebase integration
+
+2. Business Manager Full-Stack System                              2026
+   React, TypeScript, Node.js, Express, Prisma, PostgreSQL, Tailwind CSS
+   
+   ▸ Architected comprehensive business management platform for small 
+     manufacturing workflows
+   ▸ Built secure authentication system with JWT tokens and protected routes
+   ▸ Designed real-time analytics dashboard for tracking storage, inventory, 
+     finances, and operations
+   ▸ Implemented complete CRUD operations across multiple modules: Storage 
+     management, Materials inventory, Monthly charges, Employee management, 
+     Product catalog with automated calculations
+   ▸ Created RESTful API backend with Express and Prisma ORM
+   ▸ Structured scalable frontend architecture using React Context
+   ▸ Developed comprehensive documentation suite
+
+3. The Lady - E-Commerce Platform                    Live Production | 2025
+   Next.js, React, Vercel
+   🌐 Live at: theladydz.site
+   
+   ▸ Developed and deployed full-featured e-commerce website for women's 
+     shoes and bags in Algeria
+   ▸ Built product catalog system with dynamic filtering and search
+   ▸ Implemented cash-on-delivery system supporting all 69 Algerian wilayas
+   ▸ Created comprehensive admin dashboard for product inventory, orders, 
+     and customer management
+   ▸ Deployed on Vercel with optimized performance and SEO
+
+4. Instagram Follower Tracker                                       2025
+   Python, FastAPI, SQLite, SQLAlchemy, APScheduler
+   
+   ▸ Developed full-stack web application to track Instagram follower 
+     changes (including private accounts)
+   ▸ Implemented automated tracking system with configurable scheduling
+   ▸ Built RESTful API backend using FastAPI with background job scheduling
+   ▸ Created responsive dashboard with follower history, interactive charts, 
+     and analytics
+   ▸ Integrated secure authentication and session handling
+   ▸ Designed Windows startup scripts for automated service launch
+
+5. Food Delivery Mobile Application                                 2025
+   Flutter, Dart, Provider, Material 3
+   
+   ▸ Developed cross-platform food delivery application with Material 
+     Design 3
+   ▸ Implemented restaurant browsing with categorized menus and search
+   ▸ Built shopping cart system with real-time price calculation
+   ▸ Created complete checkout flow with order placement
+   ▸ Designed responsive UI optimized for both Android and iOS
+
+6. Weather Mobile Application                                       2025
+   Flutter, Dart, Geolocator, HTTP
+   
+   ▸ Built weather forecasting mobile application with GPS location 
+     integration
+   ▸ Implemented automatic location detection using Geolocator
+   ▸ Integrated weather API for real-time weather data retrieval
+   ▸ Created city search functionality for multiple Algerian cities
+   ▸ Designed clean, user-friendly interface
+
+7. Personal Portfolio Website                        Live Production | 2026
+   React 19, TypeScript, Vite 7, Python/PyMuPDF
+   🌐 Live at: sabrina-dafdaf-portfolio.vercel.app
+   
+   ▸ Designed and developed personal portfolio website showcasing projects 
+     and skills
+   ▸ Implemented interactive timeline and project gallery
+   ▸ Created custom CV builder script using Python and PyMuPDF
+   ▸ Optimized for responsive design and performance
+   ▸ Deployed on Vercel with continuous integration
+
+
+TECHNICAL SKILLS
+───────────────────────────────────────────────────────────────────────────────
+
+Mobile Development
+  Languages & Frameworks:  Flutter, Dart, Android (Java/Kotlin)
+  Tools:                   Android Studio, Provider state management
+  Platforms:               Android, iOS, cross-platform development
+
+Web Development
+  Frontend:                React, TypeScript, JavaScript, HTML5, CSS3, 
+                          Tailwind CSS
+  Build Tools:            Vite, Next.js
+  UI Libraries:           Material Design, Lucide Icons, responsive design
+
+Backend Development
+  Languages:              Python, Node.js, TypeScript, SQL
+  Frameworks:             FastAPI, Express.js
+  Databases:              PostgreSQL, SQLite, Supabase, Firebase 
+                          (Auth/Firestore)
+  ORMs:                   Prisma, SQLAlchemy
+  APIs:                   REST APIs, JWT authentication
+
+Development Tools & Practices
+  Version Control:        Git, GitHub
+  Design:                 Figma, UML, UI/UX fundamentals
+  Others:                 VS Code, Uvicorn, Axios, bcrypt, Zod validation
+  Skills:                 Problem-solving, debugging, system design, 
+                          responsive design, API integration
+
+
+LANGUAGES
+───────────────────────────────────────────────────────────────────────────────
+  Arabic:     Native
+  French:     Intermediate
+  English:    Intermediate
+
+
+ACHIEVEMENTS & HIGHLIGHTS
+───────────────────────────────────────────────────────────────────────────────
+  ✓ Successfully deployed and maintained live production e-commerce platform 
+    serving Algerian market
+  ✓ Developed enterprise monitoring solution for major telecommunications 
+    company (Ooredoo)
+  ✓ Built and published 7+ projects showcasing full-stack and mobile 
+    development expertise
+  ✓ Created comprehensive full-stack applications with secure authentication 
+    and real-time features
+  ✓ Demonstrated versatility across Flutter, React, Next.js, Python, and 
+    TypeScript ecosystems
+  ✓ Established portfolio presence with live projects on Vercel and GitHub
+
+═══════════════════════════════════════════════════════════════════════════════
